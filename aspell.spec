@@ -2,13 +2,13 @@ Summary:	GNU Aspell is an Open Source spell checker
 Summary(pl.UTF-8):	GNU Aspell jest kontrolerem pisowni
 Summary(pt_BR.UTF-8):	Verificador ortográfico
 Name:		aspell
-Version:	0.60.8.2
-Release:	2
+Version:	0.60.8.3
+Release:	1
 Epoch:		3
 License:	LGPL v2 or v2.1
 Group:		Applications/Text
 Source0:	https://ftp.gnu.org/gnu/aspell/%{name}-%{version}.tar.gz
-# Source0-md5:	bc3f30321db5d44f112ab66084421225
+# Source0-md5:	2c8b655d373b57ad96599962f51425aa
 Patch0:		%{name}-info.patch
 Patch1:		%{name}-ac.patch
 #Patch2:		%{name}-home_etc.patch
