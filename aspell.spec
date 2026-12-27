@@ -3,7 +3,7 @@ Summary(pl.UTF-8):	GNU Aspell jest kontrolerem pisowni
 Summary(pt_BR.UTF-8):	Verificador ortográfico
 Name:		aspell
 Version:	0.60.8.3
-Release:	1
+Release:	2
 Epoch:		3
 License:	LGPL v2 or v2.1
 Group:		Applications/Text
@@ -136,7 +136,9 @@ aspell.
 %{__aclocal} -I m4
 %{__autoconf}
 %{__automake}
+# noarch dictionaries are shared by 32- and 64-bit aspell, so their hashes cannot depend on size_t
 %configure \
+	--enable-32-bit-hash-fun \
 	--enable-static \
 	--enable-pkgdatadir=%{_datadir}/aspell \
 	--enable-pkglibdir=%{_prefix}/lib/aspell
